@@ -2,7 +2,6 @@
 #include <iostream>
 using namespace std;
 
-// First recursive function: O(n)
 long long powerLinear(long long a, long long n,
                       long long m, int& calls) {
     calls++;
